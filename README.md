@@ -1,4 +1,4 @@
-# homebrew-tap
+# TheMagicianDev Homebrew Tap
 
 Homebrew tap for [TheMagicianDev](https://github.com/TheMagicianDev) command-line tools.
 
@@ -36,23 +36,6 @@ brew upgrade agyp
 brew uninstall agyp
 brew untap TheMagicianDev/tap
 ```
-
-## Updating a Release
-
-1. Push a release tag (for example `v0.1.0`) in `TheMagicianDev/agyp`.
-2. Compute the tarball SHA-256:
-
-   ```sh
-   curl -fsSL https://github.com/TheMagicianDev/agyp/archive/refs/tags/v0.1.0.tar.gz | shasum -a 256
-   ```
-
-3. Update `url` and `sha256` in `Formula/agyp.rb`.
-4. Verify locally before pushing:
-
-   ```sh
-   brew install --build-from-source ./Formula/agyp.rb
-   brew test agyp
-   ```
 
 ## License
 
