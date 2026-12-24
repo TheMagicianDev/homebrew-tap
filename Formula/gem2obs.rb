@@ -7,24 +7,24 @@ class Gem2obs < Formula
   on_macos do
     on_arm do
       url "https://github.com/TheMagicianDev/gem2obs/releases/download/v0.1.0/gem2obs-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e52cfd5c9d7d3503d502bfb8ac7f46b4eb781b1d247fd8b3d33201d0c3487cc4"
+      sha256 "9992ac1182242526f31e52d4fb4a24d61875e69e053b9b2edc86541942c4e8d5"
     end
 
     on_intel do
       url "https://github.com/TheMagicianDev/gem2obs/releases/download/v0.1.0/gem2obs-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "202ced851418cb27389ad0a744f35d4cb33ef2ed0422faf3f9d9d9a9c193db17"
+      sha256 "e894a8b0410f8d856e70d87678967e201a9143f8c7f666650e26cc78bcc07347"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/TheMagicianDev/gem2obs/releases/download/v0.1.0/gem2obs-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f1770ad29b64cfae8c8e528966b71094d7154af77ec66f87501ded0c7c52b0ab"
+      sha256 "ecc4f6a56f5ea987ebec3f390f8d8bb4bbcf29126e047f06728fa3a8f01c5a89"
     end
 
     on_intel do
       url "https://github.com/TheMagicianDev/gem2obs/releases/download/v0.1.0/gem2obs-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5f4df68605c2106cb78f9a36ebedc54c043a1508976dd888ab91fa7cf910e37b"
+      sha256 "3f01d4fd240ea18ae9f1ff29ee2a049ea934f316361dbd46a7708940dd2d6185"
     end
   end
 
